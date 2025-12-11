@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>CV - Michael Bethune</title>
+  <style>
+    /* VARIABLES CV - Tons professionnels */
+    :root {
+      --primary: #2c3e50;
+      --secondary: #3498db;
+      --accent: #e74c3c;
+      --light: #ecf0f1;
+      --dark: #2c3e50;
+      --cv-bg: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.35;
+      color: var(--dark);
+      background: white;
+      font-size: 13px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .cv-container {
+      width: 210mm;
+      height: 297mm;
+      margin: 0 auto;
+      background: var(--cv-bg);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* CARTE DE VISITE - Blanche avec hauteur réduite */
+    
+
+    /* CARTE DE VISITE - Gris Clair Sophistiquée */
+/* CARTE DE VISITE - Vert Clair Professionnelle */
+.search-card {
+  background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+  color: #2e7d32;
+  padding: 20px 30px;
+  text-align: center;
+  flex-shrink: 0;
+  border: 2px solid #81c784;
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.15);
+  margin: 10px;
+  border-radius: 8px;
+}
+
+.search-card h3 {
+  font-size: 1.4em;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: #2e7d32;
+}
+
+.search-card h3::before {
+  content: '📌 ';
+}
+
+.search-card p {
+  font-size: 1.1em;
+  margin-bottom: 12px;
+  color: #388e3c;
+}
+
+.search-highlight {
+  background: #2e7d32;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-weight: 600;
+  display: inline-block;
+  margin: 0 3px;
+  font-size: 0.9em;
+}
+
+.tech-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.tech-tag {
+  background: rgba(255,255,255,0.8);
+  color: #2e7d32;
+  padding: 6px 14px;
+  border-radius: 16px;
+  font-size: 0.85em;
+  border: 1px solid #81c784;
+  font-weight: 500;
+}
+
+
+
+    /* HEADER CV - Bleu professionnel */
+    .header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      padding: 16px 24px;
+      text-align: center;
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .header::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--accent);
+    }
+
+    .header h1 {
+      font-size: 1.9em;
+      margin-bottom: 6px;
+      font-weight: 300;
+    }
+
+    .header h2 {
+      font-size: 1.2em;
+      font-weight: 400;
+      margin-bottom: 8px;
+      opacity: 0.9;
+    }
+
+    .header-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.2);
+      padding: 6px 14px;
+      border-radius: 14px;
+      font-size: 0.9em;
+    }
+
+    /* RESTE DU CSS IDENTIQUE À VOTRE VERSION ORIGINALE */
+    .main-content {
+      display: grid;
+      grid-template-columns: 35% 65%;
+      gap: 0;
+      flex-grow: 1;
+      min-height: 0;
+    }
+
+    .left-column {
+      background: var(--light);
+      padding: 20px 15px;
+      border-right: 2px solid var(--secondary);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .photo-container {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .photo {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid white;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    .section {
+      margin-bottom: 20px;
+    }
+
+    .section-title {
+      color: var(--secondary);
+      font-size: 1.05em;
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--secondary);
+      position: relative;
+    }
+
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 30px;
+      height: 2px;
+      background: var(--accent);
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 8px;
+      padding: 6px;
+      background: white;
+      border-radius: 5px;
+    }
+
+    .social-icon {
+      width: 14px;
+      height: 14px;
+      margin-right: 8px;
+      opacity: 0.7;
+    }
+
+    .contact-item a, .contact-item span {
+      color: var(--dark);
+      text-decoration: none;
+      font-size: 0.85em;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+      padding-left: 15px;
+      position: relative;
+      font-size: 0.85em;
+    }
+
+    ul li::before {
+      content: '▸';
+      position: absolute;
+      left: 0;
+      color: var(--secondary);
+      font-weight: bold;
+      font-size: 0.9em;
+    }
+
+    .right-column {
+      padding: 20px 25px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+      margin-bottom: 18px;
+    }
+
+    .skills-category {
+      margin-bottom: 15px;
+    }
+
+    .skills-category strong {
+      color: var(--primary);
+      display: block;
+      margin-bottom: 5px;
+      font-size: 0.92em;
+    }
+
+    .skills-category span {
+      font-size: 0.85em;
+      line-height: 1.35;
+    }
+
+    .timeline-item {
+      margin-bottom: 16px;
+      padding-left: 16px;
+      border-left: 2px solid var(--secondary);
+      position: relative;
+    }
+
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -5px;
+      top: 0;
+      width: 7px;
+      height: 7px;
+      background: var(--accent);
+      border-radius: 50%;
+    }
+
+    .timeline-date {
+      color: var(--secondary);
+      font-weight: 600;
+      font-size: 0.82em;
+      margin-bottom: 4px;
+    }
+
+    .timeline-title {
+      font-weight: 600;
+      margin-bottom: 5px;
+      color: var(--primary);
+      font-size: 0.92em;
+    }
+
+    .timeline-content {
+      font-size: 0.82em;
+      color: var(--dark);
+      line-height: 1.35;
+    }
+
+    /* STYLES D'IMPRESSION - Ajustés pour plus d'espace */
+    @media print {
+      body, html {
+        width: 210mm !important;
+        height: 297mm !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: white !important;
+        overflow: hidden !important;
+      }
+
+      .cv-container {
+        width: 210mm !important;
+        height: 297mm !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        box-shadow: none !important;
+        display: block !important;
+        position: relative !important;
+        overflow: hidden !important;
+        page-break-after: avoid !important;
+        page-break-inside: avoid !important;
+      }
+
+      .search-card {
+        padding: 12px 18px !important;
+        height: auto !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        margin: 6px !important;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1) !important;
+      }
+
+      .header {
+        padding: 14px 20px !important;
+        height: auto !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .main-content {
+        display: grid !important;
+        grid-template-columns: 35% 65% !important;
+        height: 252mm !important;
+        min-height: 252mm !important;
+        max-height: 252mm !important;
+        page-break-inside: avoid !important;
+      }
+
+      .left-column {
+        padding: 18px 12px !important;
+        height: 100% !important;
+        overflow: hidden !important;
+        page-break-inside: avoid !important;
+      }
+
+      .right-column {
+        padding: 18px 20px !important;
+        height: 100% !important;
+        overflow: hidden !important;
+        page-break-inside: avoid !important;
+      }
+
+      .section {
+        margin-bottom: 16px !important;
+      }
+
+      .photo {
+        width: 110px !important;
+        height: 110px !important;
+      }
+
+      body {
+        font-size: 12.5px !important;
+        line-height: 1.32 !important;
+      }
+
+      .search-card h3 {
+        font-size: 1.2em !important;
+        margin-bottom: 6px !important;
+      }
+
+      .search-card p {
+        font-size: 0.9em !important;
+        margin-bottom: 6px !important;
+      }
+
+      .header h1 {
+        font-size: 1.75em !important;
+      }
+
+      .header h2 {
+        font-size: 1.1em !important;
+      }
+
+      .section-title {
+        font-size: 1em !important;
+        margin-bottom: 8px !important;
+      }
+
+      .timeline-item {
+        margin-bottom: 14px !important;
+      }
+
+      .timeline-content {
+        font-size: 0.8em !important;
+        line-height: 1.3 !important;
+      }
+
+      .right-column .section:last-child .timeline-item {
+        margin-bottom: 12px !important;
+      }
+
+      .right-column .section:last-child .timeline-content {
+        font-size: 0.78em !important;
+        line-height: 1.25 !important;
+      }
+
+      * {
+        max-height: none !important;
+        overflow: visible !important;
+      }
+    }
+
+    @page {
+      size: A4;
+      margin: 0;
+      padding: 0;
+    }
+  </style>
+</head>
+<body>
+
+<div class="cv-container">
+  <!-- CARTE DE VISITE - Blanche et élégante (hauteur réduite) -->
+  <div class="search-card">
+    <div class="search-card-content">
+      <h3>En recherche active d'alternance</h3>
+      <p>
+        <strong>Rythme souhaité :</strong> 
+        <span class="search-highlight">1 jour cours / 4 jours entreprise</span>
+        |
+        <strong>Stacks techniques :</strong> 
+        <span class="search-highlight">Java</span>,
+        <span class="search-highlight">Angular</span>,
+        <span class="search-highlight">Python</span>,
+        <span class="search-highlight">PHP</span>,
+        <span class="search-highlight">Data</span>
+      </p>
+      <div class="tech-list">
+        <div class="tech-tag">Java/Spring Boot</div>
+        <div class="tech-tag">Angular/TypeScript</div>
+        <div class="tech-tag">Python/Django</div>
+        <div class="tech-tag">PHP/Symfony</div>
+        <div class="tech-tag">Data & Analytics</div>
+        <div class="tech-tag">PostgreSQL/MySQL</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER CV -->
+  <header class="header">
+    <h1>Michael Bethune</h1>
+    <h2>Développeur Full-Stack – Alternance</h2>
+    <div class="header-badge">ISCOD - Master Ingénierie Logicielle - Rythme 1 jour cours / 4 jours entreprise</div>
+  </header>
+
+  <div class="main-content">
+    <aside class="left-column">
+      <div class="photo-container">
+        <a href="https://michaelbethune.netlify.app" target="_blank">
+          <img src="assets/photo2.jpg" alt="Michael" class="photo">
+        </a>
+      </div>
+
+      <div class="section">
+        <h3 class="section-title">Contact</h3>
+        <div class="contact-item">
+          <img src="assets/mail.png" class="social-icon" alt="email">
+          <a href="mailto:michaelbethune01@hotmail.com">michaelbethune01@hotmail.com</a>
+        </div>
+        <div class="contact-item">
+          <img src="assets/phone.png" class="social-icon" alt="phone">
+          <a href="tel:+33620504583">+33 6 20 50 45 83</a>
+        </div>
+        <div class="contact-item">
+          <img src="assets/location.png" class="social-icon" alt="location">
+          <span>Nice, France</span>
+        </div>
+        <div class="contact-item">
+          <img src="assets/linkedin.png" class="social-icon" alt="linkedin">
+          <a href="https://linkedin.com/in/Michael-Bethune-0a636b32">LinkedIn</a>
+        </div>
+        <div class="contact-item">
+          <img src="assets/github.png" class="social-icon" alt="github">
+          <a href="https://github.com/m-kha-1">GitHub</a>
+        </div>
+        <div class="contact-item">
+          <img src="assets/portfolio.png" class="social-icon" alt="portfolio">
+          <a href="https://michaelbethune.netlify.app">Portfolio</a>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3 class="section-title">Compétences Clés</h3>
+        <ul>
+          <li>Développement Full-Stack</li>
+          <li>Architecture logicielle</li>
+          <li>Python & Data Analytics</li>
+          <li>Java & Spring Boot</li>
+          <li>PHP & Frameworks</li>
+          <li>Bases de données</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3 class="section-title">Langues</h3>
+        <ul>
+          <li>Français : Langue maternelle</li>
+          <li>Anglais : Courant</li>
+          <li>Espagnol : Courant</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3 class="section-title">Soft Skills</h3>
+        <ul>
+          <li>Collaboration en équipe</li>
+          <li>Résolution de problèmes</li>
+          <li>Adaptabilité</li>
+          <li>Apprentissage rapide</li>
+          <li>Communication</li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="right-column">
+      <div class="section">
+        <h3 class="section-title">Compétences Techniques</h3>
+        
+        <div class="skills-grid">
+          <div>
+            <div class="skills-category">
+              <strong>Backend</strong>
+              <span>Java (Spring Boot), Python (Django, Flask), PHP (Symfony), Node.js, API REST</span>
+            </div>
+            <div class="skills-category">
+              <strong>Frontend</strong>
+              <span>Angular, React, JavaScript, TypeScript, HTML5, CSS3, Bootstrap</span>
+            </div>
+          </div>
+          <div>
+            <div class="skills-category">
+              <strong>Data & Analytics</strong>
+              <span>Hadoop, Spark, Pandas, NumPy, Jupyter, Data Visualization</span>
+            </div>
+            <div class="skills-category">
+              <strong>Outils & DevOps</strong>
+              <span>Git, Docker, Linux, AWS, Agile/Scrum, CI/CD, UML</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="skills-category">
+          <strong>Bases de données</strong>
+          <span>PostgreSQL, MySQL, MongoDB, Redis, SQL, Modélisation de données</span>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3 class="section-title">Expérience Professionnelle</h3>
+        
+        <div class="timeline-item">
+          <div class="timeline-date">04/2025 – 07/2025</div>
+          <div class="timeline-title">Développeur Full-Stack | John Taylor – Monaco</div>
+          <div class="timeline-content">Développement d'outils internes et optimisation des processus commerciaux. Technologies utilisées : Java, Spring Boot, Angular.</div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">03/2024 – 07/2024</div>
+          <div class="timeline-title">Développeur | Tecken – Montpellier</div>
+          <div class="timeline-content">Application pour le groupe Sandaya : gestion des déplacements touristiques et calcul des émissions de CO2. Stack : Python, Django, PostgreSQL.</div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">09/2023 – 02/2024</div>
+          <div class="timeline-title">Développeur | Diginamic – Montpellier</div>
+          <div class="timeline-content">Application de suivi de productions audiovisuelles avec gestion des utilisateurs. Angular, TypeScript, Python, Django REST Framework.</div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">2003 – 2023</div>
+          <div class="timeline-title">Infographiste 3D / Technical Director</div>
+          <div class="timeline-content">Spécialisation lighting & rendering, scripting Python, optimisation pipeline. Studios : MPC, Cinesite, Mikros Image, BUF, Mac Guff. Développement d'outils internes en Python.</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3 class="section-title">Formation</h3>
+
+        <div class="timeline-item">
+          <div class="timeline-date">2025 – En cours</div>
+          <div class="timeline-title">ISCOD – Master Ingénierie Logicielle (Alternance)</div>
+          <div class="timeline-content">Rythme : 1 jour de cours / 4 jours en entreprise. Technologies : Java, Angular, Spring Boot. Maintien et approfondissement des compétences Python, Data et PHP sur projets réels.</div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">2023–2024</div>
+          <div class="timeline-title">Diginamic – Titre professionnel RNCP37873 - Concepteur développeur d'applications Big Data (Bac+4)</div>
+          <div class="timeline-content">Backend : Python/Django, Frontend : Angular/TypeScript, Data : Hadoop, Spark, UML, Méthodes Agile.</div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">2001</div>
+          <div class="timeline-title">Université Paris 8 – Licence Art et technologie de l'image (Bac+3)</div>
+          <div class="timeline-content">Infographie de synthèse - Programmation créative et algorithmes graphiques.</div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+</body>
+</html>
